@@ -8,7 +8,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@vlasky/quoted-printable": "^3.2.1",
     "libmime": "^5.0.0"
